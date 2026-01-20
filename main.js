@@ -1,4 +1,4 @@
-const saludar = () => {};
-
-const txt = saludar();
-console.log(txt);
+const drawTotalCart = (cart) => {
+    const DOMCartTotal = document.getElementById("cart-total");
+    DOMCartTotal.innerHTML = `$${cart.total.toFixed(2)}`; 
+};
