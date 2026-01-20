@@ -1,1 +1,3 @@
-console.log("Hola");
+const Saludar = () => {
+    return "Hola Mundo";
+};
